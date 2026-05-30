@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+  <rect width="900" height="700" fill="#fff8f2"/>
+  <rect x="230" y="180" width="440" height="390" rx="46" fill="#d6e2d2"/>
+  <rect x="305" y="265" width="290" height="230" rx="44" fill="#f3d5d9"/>
+  <path d="M355 372c37-52 68-53 95 0 36-52 67-51 95 0-50 58-139 58-190 0Z" fill="#c65676"/>
+  <text x="450" y="535" fill="#45271f" font-family="Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle">tiny love</text>
+</svg>

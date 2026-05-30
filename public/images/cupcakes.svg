@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+  <rect width="900" height="700" fill="#f9efe5"/>
+  <g transform="translate(190 170)">
+    <path d="M90 205h150l-25 185H115Z" fill="#d6e2d2"/>
+    <path d="M80 210c15-88 155-88 170 0Z" fill="#f3d5d9"/>
+    <path d="M120 155c14-70 90-70 105 0Z" fill="#fff8f2"/>
+  </g>
+  <g transform="translate(460 170)">
+    <path d="M90 205h150l-25 185H115Z" fill="#f3d5d9"/>
+    <path d="M80 210c15-88 155-88 170 0Z" fill="#7ea37d"/>
+    <path d="M120 155c14-70 90-70 105 0Z" fill="#fff8f2"/>
+  </g>
+</svg>

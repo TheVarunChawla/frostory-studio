@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fff8f2"/>
+  <circle cx="960" cy="120" r="190" fill="#f3d5d9"/>
+  <circle cx="180" cy="520" r="150" fill="#d6e2d2"/>
+  <text x="92" y="245" fill="#45271f" font-family="Arial, sans-serif" font-size="76" font-weight="800">Frostory Studio</text>
+  <text x="96" y="326" fill="#45271f" font-family="Arial, sans-serif" font-size="42">Every Celebration Has A Story</text>
+  <text x="96" y="412" fill="#b94868" font-family="Arial, sans-serif" font-size="30" font-weight="700">Home Bakery | Delhi NCR</text>
+  <path d="M742 404c96-180 286-239 368-108-98-13-154 20-196 96-56 101-133 122-172 12Z" fill="#c65676"/>
+  <path d="M780 418c39 79 151 99 223 36 35-30 70-47 112-29-47 99-159 151-272 117-76-23-101-67-63-124Z" fill="#7ea37d"/>
+</svg>
