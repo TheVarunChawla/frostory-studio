@@ -100,7 +100,7 @@ export default async function HomePage() {
             <p className="mb-2 text-sm font-bold uppercase text-primary">Meet Sheetal</p>
             <h2 className="text-balance text-3xl font-black md:text-4xl">A founder-first bakery made for memory-rich celebrations</h2>
             <p className="mt-5 text-muted-foreground">
-              Frostory Studio began with Sheetal Soni's love for making celebrations feel personal. Every cake is discussed, designed, and finished with the care of a home kitchen and the discipline of a growing bakery brand.
+              Frostory Studio began with Sheetal Soni&apos;s love for making celebrations feel personal. Every cake is discussed, designed, and finished with the care of a home kitchen and the discipline of a growing bakery brand.
             </p>
             <div className="mt-6 rounded-lg border bg-secondary/45 p-5">
               <p className="font-bold">Why Frostory exists</p>

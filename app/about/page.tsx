@@ -30,7 +30,7 @@ export default function AboutPage() {
             <p className="mb-3 text-sm font-bold uppercase text-primary">Founder Story</p>
             <h1 className="text-balance text-4xl font-black md:text-6xl">Meet Sheetal Soni</h1>
             <p className="mt-6 text-lg text-muted-foreground">
-              Frostory Studio is Sheetal's home bakery for celebrations that deserve more than a standard cake. It brings together homemade warmth, thoughtful design, and the little stories that make a dessert feel made for one family.
+              Frostory Studio is Sheetal&apos;s home bakery for celebrations that deserve more than a standard cake. It brings together homemade warmth, thoughtful design, and the little stories that make a dessert feel made for one family.
             </p>
           </div>
         </div>
@@ -44,7 +44,7 @@ export default function AboutPage() {
               <CardTitle>Vision</CardTitle>
             </CardHeader>
             <CardContent className="text-sm text-muted-foreground">
-              To become Delhi NCR's most trusted story-driven home bakery for custom celebration cakes.
+              To become Delhi NCR&apos;s most trusted story-driven home bakery for custom celebration cakes.
             </CardContent>
           </Card>
           <Card>

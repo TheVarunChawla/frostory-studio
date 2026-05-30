@@ -43,13 +43,17 @@ export async function getGalleryItems(): Promise<GalleryItem[]> {
     id: item.id,
     title: item.title,
     slug: item.slug,
-    category: item.categories?.name ?? "Custom Cakes",
+    category: getRelationName(item.categories) ?? "Custom Cakes",
     description: item.description,
     startingPrice: item.starting_price,
     flavours: item.flavours ?? [],
     image: item.gallery_images?.[0]?.image_url ?? galleryItems[0].image,
     alt: item.gallery_images?.[0]?.alt_text ?? item.title
   }));
+}
+
+function getRelationName(value: { name?: string } | { name?: string }[] | null | undefined) {
+  return Array.isArray(value) ? value[0]?.name : value?.name;
 }
 
 export async function getPublishedReviews(): Promise<Review[]> {
