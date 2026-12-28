@@ -37,7 +37,7 @@ export default function ContactPage() {
             </Card>
             <div className="min-h-64 rounded-lg border bg-secondary/45 p-6">
               <p className="font-bold">Find us on Google</p>
-              <p className="mt-2 text-sm text-muted-foreground">See our listing, reviews and directions on Google Maps.</p><a className="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground" href="https://share.google/QuKQuTwfG8NPuxKpy" target="_blank" rel="noreferrer"><MapPin className="h-4 w-4" /> Find us on Google Maps</a>             <a className="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground" href="https://share.google/QuKQuTwfG8NPuxKpy" target="_blank" rel="noreferrer"><MapPin className="h-4 w-4" /> Find us on Google Maps</a>
+              <p className="mt-2 text-sm text-muted-foreground">See our listing, reviews and directions on Google Maps.</p><a className="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground" href="https://share.google/QuKQuTwfG8NPuxKpy" target="_blank" rel="noreferrer"><MapPin className="h-4 w-4" /> Find us on Google Maps</a>             
             </div>
           </div>
           <ContactForm />
