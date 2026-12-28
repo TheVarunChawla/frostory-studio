@@ -54,7 +54,7 @@ export const galleryItems: GalleryItem[] = [
     description: "A soft pink vanilla cake with edible pearls, florals, and a handwritten topper.",
     startingPrice: 399,
     flavours: ["Vanilla", "Strawberry", "Chocolate"],
-    image: "/images/menu/34-eggless-chocolate-truffle-cake-500g.jpg",
+    image: "/images/menu/39-eggless-vanilla-cake-500g.jpg",
     alt: "Pastel birthday cake with frosting flowers"
   },
   {
@@ -65,7 +65,7 @@ export const galleryItems: GalleryItem[] = [
     description: "Rich chocolate sponge, ganache layers, and a clean floral finish.",
     startingPrice: 449,
     flavours: ["Belgian Chocolate", "Hazelnut", "Mocha"],
-    image: "/images/menu/14-eggless-red-velvet-heart-cake.jpg",
+    image: "/images/menu/34-eggless-chocolate-truffle-cake-500g.jpg",
     alt: "Chocolate anniversary cake"
   },
   {
