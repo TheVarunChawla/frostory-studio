@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { CategoryCard } from "@/components/category-card";
 import { SectionHeading } from "@/components/section-heading";
-import { categories, reviews } from "@/lib/data";
+import { categories, menuItems, reviews } from "@/lib/data";
 import { getPublishedStories } from "@/lib/queries";
 import { whatsappUrl } from "@/lib/utils";
 
@@ -68,6 +68,29 @@ export default async function HomePage() {
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {categories.map((category) => (
               <CategoryCard key={category.slug} category={category} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container-page">
+          <SectionHeading eyebrow="Full Menu" title="Everything we bake, with prices">
+            100% eggless. Order any item on WhatsApp — custom cakes need just 1 day notice.
+          </SectionHeading>
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            {menuItems.map((group) => (
+              <div key={group.category}>
+                <h3 className="mb-3 font-black">{group.category}</h3>
+                <ul className="space-y-2 text-sm">
+                  {group.items.map(([name, price]) => (
+                    <li key={name} className="flex items-baseline justify-between gap-3">
+                      <a className="hover:underline" href={whatsappUrl(`Hello Frostory Studio, I would like to order: ${name} (Rs. ${price})`)} target="_blank" rel="noreferrer">{name}</a>
+                      <span className="font-bold">Rs. {price}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
         </div>
