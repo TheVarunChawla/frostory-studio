@@ -37,9 +37,9 @@ export const categories: Category[] = [
     image: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?q=80&w=1200&auto=format&fit=crop"
   },
   {
-    title: "Seasonal Specials",
-    slug: "seasonal-specials",
-    description: "Festival boxes, winter flavours, themed hampers, and limited menus.",
+    title: "Tea Cakes",
+    slug: "tea-cakes",
+    description: "Our signature eggless tea cakes — soft, homestyle, perfect with chai.",
     startingPrice: 219,
     image: "https://images.unsplash.com/photo-1514517220035-12786a5673e2?q=80&w=1200&auto=format&fit=crop"
   }
@@ -105,7 +105,7 @@ export const galleryItems: GalleryItem[] = [
     id: "g6",
     title: "Festive Dessert Hamper",
     slug: "festive-dessert-hamper",
-    category: "Seasonal Specials",
+    category: "Tea Cakes",
     description: "Curated brownies, cupcakes, cookies, and mini cakes for festive gifting.",
     startingPrice: 699,
     flavours: ["Assorted", "Chocolate", "Seasonal"],
@@ -203,7 +203,8 @@ export const faqs = [
 ];
 
 export const menuItems: { category: string; items: [string, number][] }[] = [
-  { category: "Whole Cakes (500g)", items: [["Eggless Vanilla Cake",399],["Eggless Pineapple Cake",399],["Eggless Butterscotch Cake",399],["Eggless Choco Vanilla Cake",399],["Eggless Classic Chocolate Cake",429],["Eggless Black Forest Cake",429],["Eggless Chocolate Truffle Cake",449],["Eggless Chocolate Mud Cake",449],["Eggless KitKat Cake",449],["Eggless Blueberry Cake",449],["Eggless Fresh Fruit Cake",449],["Eggless Belgian Chocolate Cake",479],["Eggless Strawberry Cream Cake",499],["Eggless Red Velvet Cake",525],["Eggless Almond Fresh Fruit Cake",549],["Eggless Chocolate Truffle Cake (1kg)",899]] },
+  { category: "Whole Cakes (500g)", items: [["Eggless Vanilla Cake",399],["Eggless Pineapple Cake",399],["Eggless Butterscotch Cake",399],["Eggless Choco Vanilla Cake",399],["Eggless Classic Chocolate Cake",429],["Eggless Black Forest Cake",429],["Eggless Chocolate Truffle Cake",449],["Eggless Chocolate Mud Cake",449],["Eggless KitKat Cake",449],["Eggless Blueberry Cake",449],["Eggless Fresh Fruit Cake",449],["Eggless Belgian Chocolate Cake",479],["Eggless Strawberry Cream Cake",499],["Eggless Red Velvet Cake",525],["Eggless Almond Fresh Fruit Cake",549]] },
+  { category: "Whole Cakes (1kg)", items: [["Eggless Chocolate Truffle Cake (1kg)", 899]] }, 
   { category: "Heart-Shaped Cakes (500g)", items: [["Eggless Butterscotch Heart Cake",449],["Eggless Red Velvet Heart Cake",499],["Eggless Belgian Chocolate Heart Cake",499]] },
   { category: "Pastries (Square)", items: [["Eggless Pineapple Pastry",129],["Eggless Classic Truffle Pastry",129],["Eggless Dutch Truffle Pastry",139],["Eggless Hazelnut Praline Pastry",139],["Eggless Rich Chocolate Pastry",149],["Eggless Mango Cheesecake Slice",249]] },
   { category: "Bento Cakes (300g)", items: [["Eggless Chocolate Bento Cake",299],["Eggless Vanilla Bento Cake",299],["Eggless Red Velvet Bento Cake",349]] },
