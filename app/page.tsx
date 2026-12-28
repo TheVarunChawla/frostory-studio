@@ -46,7 +46,7 @@ export default async function HomePage() {
           </div>
           <div className="relative min-h-[420px] overflow-hidden rounded-lg border bg-card shadow-soft">
             <Image
-              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1400&auto=format&fit=crop"
+              src="/images/menu/13-eggless-chocolate-truffle-cake-1kg.jpg"
               alt="Handcrafted celebration cake"
               fill
               priority
