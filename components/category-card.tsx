@@ -5,7 +5,7 @@ import type { Category } from "@/lib/types";
 
 export function CategoryCard({ category }: { category: Category }) {
   return (
-    <Link href={`/gallery?category=${category.slug}`} className="group overflow-hidden rounded-lg border bg-card shadow-soft">
+    <Link href={`/gallery?category=${category.slug}`} className="group block overflow-hidden rounded-lg border bg-card shadow-soft">
       <div className="relative aspect-[4/3]">
         <Image src={category.image} alt={category.title} fill className="object-cover transition duration-500 group-hover:scale-105" />
       </div>
