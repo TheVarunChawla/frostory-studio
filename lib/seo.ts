@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "Frostory Studio",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  instagram: process.env.NEXT_PUBLIC_INSTAGRAM_URL ?? "https://www.instagram.com/frostory.studio",
+  instagram: "https://www.instagram.com/frostory.studio",
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "918595278090",
   founder: "Sheetal Soni",
   area: "Delhi NCR"
