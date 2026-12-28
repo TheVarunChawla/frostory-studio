@@ -28,7 +28,7 @@ export default function ContactPage() {
                   <Instagram className="h-5 w-5 text-primary" /> @frostory.studio
                 </a>
                 <p className="flex items-center gap-3">
-                  <Mail className="h-5 w-5 text-primary" /> hello@frostorystudio.com
+                  <Mail className="h-5 w-5 text-primary" /> <a href="mailto:frostory.studio@gmail.com" className="hover:underline">frostory.studio@gmail.com</a>
                 </p>
                 <p className="flex items-center gap-3">
                   <MapPin className="h-5 w-5 text-primary" /> Delhi, Noida, Ghaziabad, Gurugram, Faridabad
@@ -36,8 +36,8 @@ export default function ContactPage() {
               </CardContent>
             </Card>
             <div className="min-h-64 rounded-lg border bg-secondary/45 p-6">
-              <p className="font-bold">Google Maps Placeholder</p>
-              <p className="mt-2 text-sm text-muted-foreground">Add Google Business Profile embed after the listing URL is configured in admin settings.</p>
+              <p className="font-bold">Find us on Google</p>
+              <p className="mt-2 text-sm text-muted-foreground">See our listing, reviews and directions on Google Maps.</p><a className="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground" href="https://share.google/QuKQuTwfG8NPuxKpy" target="_blank" rel="noreferrer"><MapPin className="h-4 w-4" /> Find us on Google Maps</a>             <a className="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground" href="https://share.google/QuKQuTwfG8NPuxKpy" target="_blank" rel="noreferrer"><MapPin className="h-4 w-4" /> Find us on Google Maps</a>
             </div>
           </div>
           <ContactForm />
