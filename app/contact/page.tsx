@@ -25,7 +25,7 @@ export default function ContactPage() {
                   <MessageCircle className="h-5 w-5 text-primary" /> +91 8595278090
                 </a>
                 <a className="flex items-center gap-3" href={siteConfig.instagram} target="_blank" rel="noreferrer">
-                  <Instagram className="h-5 w-5 text-primary" /> @frostory_studio
+                  <Instagram className="h-5 w-5 text-primary" /> @frostory.studio
                 </a>
                 <p className="flex items-center gap-3">
                   <Mail className="h-5 w-5 text-primary" /> hello@frostorystudio.com
