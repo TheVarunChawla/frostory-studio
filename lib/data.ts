@@ -34,14 +34,14 @@ export const categories: Category[] = [
     slug: "bento-cakes",
     description: "Tiny cakes with big feelings, made for sweet notes and intimate surprises.",
     startingPrice: 299,
-    image: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?q=80&w=1200&auto=format&fit=crop"
+    image: "/images/menu/17-eggless-chocolate-bento-cake-v2.jpg"
   },
   {
     title: "Tea Cakes",
     slug: "tea-cakes",
     description: "Our signature eggless tea cakes — soft, homestyle, perfect with chai.",
     startingPrice: 219,
-    image: "https://images.unsplash.com/photo-1514517220035-12786a5673e2?q=80&w=1200&auto=format&fit=crop"
+    image: "/images/menu/49-eggless-chocolate-chips-tea-cake.jpg"
   }
 ];
 
