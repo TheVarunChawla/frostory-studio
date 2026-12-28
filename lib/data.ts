@@ -201,3 +201,15 @@ export const faqs = [
   ["Do you deliver across Delhi NCR?", "Yes, we deliver across Delhi from Patel Nagar. Share your address on WhatsApp for confirmation."],
   ["Can I share a reference image?", "Yes. The order form supports reference uploads, and WhatsApp is best for quick visual discussions."]
 ];
+
+export const menuItems: { category: string; items: [string, number][] }[] = [
+  { category: "Whole Cakes (500g)", items: [["Eggless Vanilla Cake",399],["Eggless Pineapple Cake",399],["Eggless Butterscotch Cake",399],["Eggless Choco Vanilla Cake",399],["Eggless Classic Chocolate Cake",429],["Eggless Black Forest Cake",429],["Eggless Chocolate Truffle Cake",449],["Eggless Chocolate Mud Cake",449],["Eggless KitKat Cake",449],["Eggless Blueberry Cake",449],["Eggless Fresh Fruit Cake",449],["Eggless Belgian Chocolate Cake",479],["Eggless Strawberry Cream Cake",499],["Eggless Red Velvet Cake",525],["Eggless Almond Fresh Fruit Cake",549],["Eggless Chocolate Truffle Cake (1kg)",899]] },
+  { category: "Heart-Shaped Cakes (500g)", items: [["Eggless Butterscotch Heart Cake",449],["Eggless Red Velvet Heart Cake",499],["Eggless Belgian Chocolate Heart Cake",499]] },
+  { category: "Pastries (Square)", items: [["Eggless Pineapple Pastry",129],["Eggless Classic Truffle Pastry",129],["Eggless Dutch Truffle Pastry",139],["Eggless Hazelnut Praline Pastry",139],["Eggless Rich Chocolate Pastry",149],["Eggless Mango Cheesecake Slice",249]] },
+  { category: "Bento Cakes (300g)", items: [["Eggless Chocolate Bento Cake",299],["Eggless Vanilla Bento Cake",299],["Eggless Red Velvet Bento Cake",349]] },
+  { category: "Cupcakes", items: [["Eggless Vanilla Cupcake",119],["Eggless Chocolate Cupcake",119],["Eggless Red Velvet Cupcake",119],["Eggless Blueberry Cupcake",119],["Eggless Strawberry Cupcake",119]] },
+  { category: "Jar Cakes (200g)", items: [["Eggless Chocolate Jar Cake",149],["Eggless Vanilla Jar Cake",159],["Eggless Strawberry Jar Cake",159],["Eggless Blueberry Jar Cake",159],["Eggless Choco Mud Jar Cake",179]] },
+  { category: "Brownies, Lava & Cookies", items: [["Eggless Fudge Brownie",119],["Eggless Cookie Brownie",119],["Eggless Choco Lava Cake",119],["Eggless Millionaire Brownie",129],["Eggless Chocolate Chip Cookies (Pack of 4)",149],["Eggless Walnut Brownie",159]] },
+  { category: "Tea Cakes (200g)", items: [["Eggless Chocolate Chips Tea Cake",219],["Eggless Whole Wheat Jaggery Tea Cake",299],["Eggless Walnut Jaggery Tea Cake",299]] },
+  { category: "Cold Coffee (250ml)", items: [["Classic Cold Coffee",149],["Vanilla Cold Coffee",159],["Chocolate Cold Coffee",169],["Hazelnut Cold Coffee",179],["Chocolate Jar Cake + Classic Cold Coffee Combo",249]] },
+];
