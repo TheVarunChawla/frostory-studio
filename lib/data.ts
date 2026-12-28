@@ -6,28 +6,28 @@ export const categories: Category[] = [
     slug: "birthday-cakes",
     description: "Personal designs for first birthdays, milestone birthdays, and quiet family surprises.",
     startingPrice: 399,
-    image: "https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?q=80&w=1200&auto=format&fit=crop"
+    image: "/images/menu/34-eggless-chocolate-truffle-cake-500g.jpg"
   },
   {
     title: "Anniversary Cakes",
     slug: "anniversary-cakes",
     description: "Elegant cakes with initials, florals, memories, and flavours that feel like your story.",
     startingPrice: 399,
-    image: "https://images.unsplash.com/photo-1464195244916-405fa0a82545?q=80&w=1200&auto=format&fit=crop"
+    image: "/images/menu/14-eggless-red-velvet-heart-cake.jpg"
   },
   {
     title: "Brownies",
     slug: "brownies",
     description: "Fudgy, giftable brownie boxes for celebrations, thank-yous, and late-night cravings.",
     startingPrice: 119,
-    image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=1200&auto=format&fit=crop"
+    image: "/images/menu/47-eggless-fudge-brownie.jpg"
   },
   {
     title: "Cupcakes",
     slug: "cupcakes",
     description: "Small-batch cupcakes for parties, office treats, bridesmaids, and children.",
     startingPrice: 119,
-    image: "https://images.unsplash.com/photo-1519869325930-281384150729?q=80&w=1200&auto=format&fit=crop"
+    image: "/images/menu/20-eggless-chocolate-cupcake.jpg"
   },
   {
     title: "Bento Cakes",
@@ -54,7 +54,7 @@ export const galleryItems: GalleryItem[] = [
     description: "A soft pink vanilla cake with edible pearls, florals, and a handwritten topper.",
     startingPrice: 399,
     flavours: ["Vanilla", "Strawberry", "Chocolate"],
-    image: categories[0].image,
+    image: "/images/menu/34-eggless-chocolate-truffle-cake-500g.jpg",
     alt: "Pastel birthday cake with frosting flowers"
   },
   {
@@ -65,7 +65,7 @@ export const galleryItems: GalleryItem[] = [
     description: "Rich chocolate sponge, ganache layers, and a clean floral finish.",
     startingPrice: 449,
     flavours: ["Belgian Chocolate", "Hazelnut", "Mocha"],
-    image: categories[1].image,
+    image: "/images/menu/14-eggless-red-velvet-heart-cake.jpg",
     alt: "Chocolate anniversary cake"
   },
   {
@@ -76,7 +76,7 @@ export const galleryItems: GalleryItem[] = [
     description: "Dense fudge brownies packed for gifting with optional notes and ribbons.",
     startingPrice: 119,
     flavours: ["Walnut", "Classic Fudge", "Nutella"],
-    image: categories[2].image,
+    image: "/images/menu/47-eggless-fudge-brownie.jpg",
     alt: "Chocolate brownie pieces"
   },
   {
@@ -87,7 +87,7 @@ export const galleryItems: GalleryItem[] = [
     description: "Six or twelve cupcakes with buttercream rosettes and custom colour palettes.",
     startingPrice: 119,
     flavours: ["Vanilla", "Red Velvet", "Chocolate"],
-    image: categories[3].image,
+    image: "/images/menu/20-eggless-chocolate-cupcake.jpg",
     alt: "Cupcakes with frosting"
   },
   {
@@ -98,7 +98,7 @@ export const galleryItems: GalleryItem[] = [
     description: "A cute bento cake for notes, apologies, proposals, and small wins.",
     startingPrice: 299,
     flavours: ["Chocolate", "Vanilla", "Pineapple"],
-    image: categories[4].image,
+    image: "/images/menu/17-eggless-chocolate-bento-cake-v2.jpg",
     alt: "Small bento cake"
   },
   {
@@ -109,7 +109,7 @@ export const galleryItems: GalleryItem[] = [
     description: "Curated brownies, cupcakes, cookies, and mini cakes for festive gifting.",
     startingPrice: 699,
     flavours: ["Assorted", "Chocolate", "Seasonal"],
-    image: categories[5].image,
+    image: "/images/menu/49-eggless-chocolate-chips-tea-cake.jpg",
     alt: "Festive dessert table"
   }
 ];
@@ -124,7 +124,7 @@ export const stories: Story[] = [
       "A family wanted a cake that felt like their grandmother's old garden. The final design used soft florals, a gentle vanilla sponge, and a message from every grandchild.",
     memoryNotes: "Keep the palette gentle, like old family photographs.",
     date: "2026-02-12",
-    image: categories[0].image
+    image: "/images/menu/34-eggless-chocolate-truffle-cake-500g.jpg"
   },
   {
     id: "s2",
@@ -135,7 +135,7 @@ export const stories: Story[] = [
       "A tiny cake carried a very big question. It was packed with a custom note, delivered quietly, and became part of a new beginning.",
     memoryNotes: "Minimal design, one line, plenty of feeling.",
     date: "2026-03-05",
-    image: categories[4].image
+    image: "/images/menu/17-eggless-chocolate-bento-cake-v2.jpg"
   },
   {
     id: "s3",
@@ -146,7 +146,7 @@ export const stories: Story[] = [
       "A founder ordered small brownie boxes for her first team celebration. Each box carried a handwritten thank-you.",
     memoryNotes: "Giftable, neat, warm, and easy to share.",
     date: "2026-04-18",
-    image: categories[2].image
+    image: "/images/menu/47-eggless-fudge-brownie.jpg"
   }
 ];
 
