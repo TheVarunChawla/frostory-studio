@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/form-fields";
@@ -11,7 +11,8 @@ const pageSize = 6;
 
 export function GalleryGrid({ items, categories }: { items: GalleryItem[]; categories: string[] }) {
   const [query, setQuery] = useState("");
-  const [category, setCategory] = useState("All");
+  const [category, setCategory] = useState("All");   useEffect(() => {     const slug = new URLSearchParams(window.location.search).get("category");     const map: Record<string, string> = {       "birthday-cakes": "Birthday Cakes",       "anniversary-cakes": "Anniversary Cakes",       brownies: "Brownies",       cupcakes: "Cupcakes",       "bento-cakes": "Bento Cakes",       "tea-cakes": "Tea Cakes",     };     if (slug && map[slug]) setCategory(map[slug]);   }, []);
+  
   const [page, setPage] = useState(1);
   const [active, setActive] = useState<GalleryItem | null>(null);
 
