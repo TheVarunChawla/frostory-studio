@@ -5,42 +5,42 @@ export const categories: Category[] = [
     title: "Birthday Cakes",
     slug: "birthday-cakes",
     description: "Personal designs for first birthdays, milestone birthdays, and quiet family surprises.",
-    startingPrice: 1200,
+    startingPrice: 399,
     image: "https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?q=80&w=1200&auto=format&fit=crop"
   },
   {
     title: "Anniversary Cakes",
     slug: "anniversary-cakes",
     description: "Elegant cakes with initials, florals, memories, and flavours that feel like your story.",
-    startingPrice: 1500,
+    startingPrice: 399,
     image: "https://images.unsplash.com/photo-1464195244916-405fa0a82545?q=80&w=1200&auto=format&fit=crop"
   },
   {
     title: "Brownies",
     slug: "brownies",
     description: "Fudgy, giftable brownie boxes for celebrations, thank-yous, and late-night cravings.",
-    startingPrice: 499,
+    startingPrice: 119,
     image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=1200&auto=format&fit=crop"
   },
   {
     title: "Cupcakes",
     slug: "cupcakes",
     description: "Small-batch cupcakes for parties, office treats, bridesmaids, and children.",
-    startingPrice: 600,
+    startingPrice: 119,
     image: "https://images.unsplash.com/photo-1519869325930-281384150729?q=80&w=1200&auto=format&fit=crop"
   },
   {
     title: "Bento Cakes",
     slug: "bento-cakes",
     description: "Tiny cakes with big feelings, made for sweet notes and intimate surprises.",
-    startingPrice: 699,
+    startingPrice: 299,
     image: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?q=80&w=1200&auto=format&fit=crop"
   },
   {
     title: "Seasonal Specials",
     slug: "seasonal-specials",
     description: "Festival boxes, winter flavours, themed hampers, and limited menus.",
-    startingPrice: 799,
+    startingPrice: 219,
     image: "https://images.unsplash.com/photo-1514517220035-12786a5673e2?q=80&w=1200&auto=format&fit=crop"
   }
 ];
@@ -52,7 +52,7 @@ export const galleryItems: GalleryItem[] = [
     slug: "pastel-birthday-garden",
     category: "Birthday Cakes",
     description: "A soft pink vanilla cake with edible pearls, florals, and a handwritten topper.",
-    startingPrice: 1600,
+    startingPrice: 399,
     flavours: ["Vanilla", "Strawberry", "Chocolate"],
     image: categories[0].image,
     alt: "Pastel birthday cake with frosting flowers"
@@ -63,7 +63,7 @@ export const galleryItems: GalleryItem[] = [
     slug: "classic-chocolate-anniversary",
     category: "Anniversary Cakes",
     description: "Rich chocolate sponge, ganache layers, and a clean floral finish.",
-    startingPrice: 1800,
+    startingPrice: 449,
     flavours: ["Belgian Chocolate", "Hazelnut", "Mocha"],
     image: categories[1].image,
     alt: "Chocolate anniversary cake"
@@ -74,7 +74,7 @@ export const galleryItems: GalleryItem[] = [
     slug: "fudge-brownie-box",
     category: "Brownies",
     description: "Dense fudge brownies packed for gifting with optional notes and ribbons.",
-    startingPrice: 499,
+    startingPrice: 119,
     flavours: ["Walnut", "Classic Fudge", "Nutella"],
     image: categories[2].image,
     alt: "Chocolate brownie pieces"
@@ -85,7 +85,7 @@ export const galleryItems: GalleryItem[] = [
     slug: "rosette-cupcake-set",
     category: "Cupcakes",
     description: "Six or twelve cupcakes with buttercream rosettes and custom colour palettes.",
-    startingPrice: 600,
+    startingPrice: 119,
     flavours: ["Vanilla", "Red Velvet", "Chocolate"],
     image: categories[3].image,
     alt: "Cupcakes with frosting"
@@ -96,7 +96,7 @@ export const galleryItems: GalleryItem[] = [
     slug: "tiny-love-bento",
     category: "Bento Cakes",
     description: "A cute bento cake for notes, apologies, proposals, and small wins.",
-    startingPrice: 699,
+    startingPrice: 299,
     flavours: ["Chocolate", "Vanilla", "Pineapple"],
     image: categories[4].image,
     alt: "Small bento cake"
@@ -107,7 +107,7 @@ export const galleryItems: GalleryItem[] = [
     slug: "festive-dessert-hamper",
     category: "Seasonal Specials",
     description: "Curated brownies, cupcakes, cookies, and mini cakes for festive gifting.",
-    startingPrice: 999,
+    startingPrice: 699,
     flavours: ["Assorted", "Chocolate", "Seasonal"],
     image: categories[5].image,
     alt: "Festive dessert table"
@@ -196,8 +196,8 @@ export const blogPosts: BlogPost[] = [
 ];
 
 export const faqs = [
-  ["How early should I order?", "For custom cakes, 3 to 5 days is ideal. Larger or themed designs may need more time."],
-  ["Do you make eggless cakes?", "Yes. Eggless options are available for most flavours."],
-  ["Do you deliver across Delhi NCR?", "Delivery depends on area, timing, and cake size. Share your address on WhatsApp for confirmation."],
+  ["How early should I order?", "Custom cakes need just 1 day notice. Larger or themed designs may need a little more time."],
+  ["Do you make eggless cakes?", "Yes — every Frostory cake is 100% eggless."],
+  ["Do you deliver across Delhi NCR?", "Yes, we deliver across Delhi from Patel Nagar. Share your address on WhatsApp for confirmation."],
   ["Can I share a reference image?", "Yes. The order form supports reference uploads, and WhatsApp is best for quick visual discussions."]
 ];
