@@ -14,7 +14,7 @@ export default function OrderPage({ searchParams }: { searchParams: Promise<{ ca
     <section className="section">
       <div className="container-page">
         <SectionHeading eyebrow="Order" title="Tell Frostory what you are celebrating">
-          Your enquiry is saved when Supabase is connected, then WhatsApp opens with a prefilled message.
+          Share a few details and we will continue on WhatsApp with a prefilled message - easy as cake.
         </SectionHeading>
         <OrderSearchForm searchParams={searchParams} />
       </div>
