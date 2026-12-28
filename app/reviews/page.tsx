@@ -36,7 +36,7 @@ export default async function ReviewsPage() {
             <h2 className="text-2xl font-black">Love your Frostory experience?</h2>
             <p className="mt-3 text-muted-foreground">A Google review helps new customers trust a home bakery before placing their first custom order.</p>
             <p className="mt-5 rounded-md border bg-background p-3 text-sm font-semibold">
-              Google review URL configurable in admin.
+              <a href="https://share.google/QuKQuTwfG8NPuxKpy" target="_blank" rel="noreferrer" className="underline">Review us on Google</a>
             </p>
           </div>
         </div>
