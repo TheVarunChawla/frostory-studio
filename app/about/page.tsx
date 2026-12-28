@@ -3,7 +3,7 @@ import Image from "next/image";
 import { Heart, Sparkles, Timer, Wand2 } from "lucide-react";
 import { SectionHeading } from "@/components/section-heading";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo"; import { whatsappUrl } from "@/lib/utils";
 
 export const metadata: Metadata = pageMetadata(
   "About Sheetal Soni",
@@ -30,7 +30,7 @@ export default function AboutPage() {
             <p className="mb-3 text-sm font-bold uppercase text-primary">Founder Story</p>
             <h1 className="text-balance text-4xl font-black md:text-6xl">Meet Sheetal Soni</h1>
             <p className="mt-6 text-lg text-muted-foreground">
-              Frostory Studio is Sheetal&apos;s home bakery for celebrations that deserve more than a standard cake. It brings together homemade warmth, thoughtful design, and the little stories that make a dessert feel made for one family.
+              Frostory Studio is Sheetal&apos;s home bakery for celebrations that deserve more than a standard cake. It brings together homemade warmth, thoughtful design, and the little stories that make a dessert feel made for one family.<span className="mt-6 block"><a className="inline-flex items-center gap-2 rounded-md bg-primary px-5 py-3 text-base font-semibold text-primary-foreground" href={whatsappUrl("Hi Frostory Studio! I would like to order a cake.")} target="_blank" rel="noreferrer">Order on WhatsApp</a></span>
             </p>
           </div>
         </div>
