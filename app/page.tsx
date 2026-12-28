@@ -14,7 +14,7 @@ const reasons: [LucideIcon, string][] = [
   [Wand2, "Customized Designs"],
   [Leaf, "Premium Ingredients"],
   [Heart, "Made With Love"],
-  [Truck, "Delhi NCR Delivery"],
+  [Truck, "100% Eggless"],
   [Sparkles, "Attention To Detail"]
 ];
 
@@ -27,11 +27,11 @@ export default async function HomePage() {
         <div className="container-page grid min-h-[calc(100vh-4rem)] items-center gap-10 px-4 py-12 lg:grid-cols-[1fr_0.9fr]">
           <div>
             <p className="mb-4 inline-flex rounded-md bg-background px-3 py-1 text-sm font-bold text-primary">
-              Home Bakery in Delhi NCR
+              100% Eggless • Patel Nagar, Delhi
             </p>
             <h1 className="text-balance text-5xl font-black leading-tight md:text-7xl">Every Celebration Has A Story</h1>
             <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-              Handcrafted cakes, brownies, and desserts made with love to celebrate your most special moments.
+              100% eggless cakes from Patel Nagar — 500g cakes from Rs. 399, custom cakes in 1 day, signature tea cakes, pastries, bentos and jar cakes delivered across Delhi.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Button asChild size="default">
@@ -149,9 +149,9 @@ export default async function HomePage() {
           </div>
           <div className="rounded-lg border bg-card p-6 shadow-soft">
             <p className="font-bold">Instagram feed</p>
-            <p className="mt-2 text-sm text-muted-foreground">Connect the Instagram Basic Display API or embed a verified widget here after deployment.</p>
+            <p className="mt-2 text-sm text-muted-foreground">Fresh bakes, new flavours and order updates — follow @frostory.studio on Instagram.</p>
             <Button asChild className="mt-5" variant="outline">
-              <a href="https://www.instagram.com/frostory_studio" target="_blank" rel="noreferrer">Open Instagram</a>
+              <a href="https://www.instagram.com/frostory.studio" target="_blank" rel="noreferrer">Open Instagram</a>
             </Button>
           </div>
         </div>
