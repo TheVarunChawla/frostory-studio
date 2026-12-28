@@ -10,7 +10,7 @@ export function Footer() {
         <div>
           <Logo />
           <p className="mt-4 max-w-md text-sm text-muted-foreground">
-            Handcrafted cakes, brownies, and desserts made by Sheetal Soni for celebrations across Delhi NCR.
+            100% eggless cakes, tea cakes, pastries and brownies made by Sheetal Soni in Patel Nagar, Delhi. Delivery across Delhi.
           </p>
         </div>
         <div className="grid gap-2 text-sm">
@@ -28,7 +28,9 @@ export function Footer() {
           <a className="flex items-center gap-2" href={`https://wa.me/${siteConfig.whatsapp}`} target="_blank" rel="noreferrer">
             <MessageCircle className="h-4 w-4" /> WhatsApp
           </a>
-          <p>Delhi NCR</p>
+          <p>Patel Nagar, Delhi</p>         
+          <p>WhatsApp: +91 85952 78090</p>         
+          <p>Open daily 10 AM - 10 PM</p>
         </div>
       </div>
     </footer>
