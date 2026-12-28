@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { CategoryCard } from "@/components/category-card";
 import { SectionHeading } from "@/components/section-heading";
-import { categories, menuItems, reviews } from "@/lib/data";
+import { categories, faqs, menuItems, reviews } from "@/lib/data";
 import { getPublishedStories } from "@/lib/queries";
 import { whatsappUrl } from "@/lib/utils";
 
@@ -180,7 +180,12 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="section bg-primary text-primary-foreground">
+      <section className="section"> 
+        <div className="container-page"> 
+          <SectionHeading eyebrow="FAQ" title="Good to know before you order" /> 
+          <div className="grid gap-4 md:grid-cols-2"> 
+            {faqs.map(([question, answer]) => ( <Card key={question}> <CardHeader> <CardTitle>{question}</CardTitle> </CardHeader> <CardContent> <p className="text-sm text-muted-foreground">{answer}</p> </CardContent> </Card> ))} </div> </div> 
+      </section> <section className="section bg-primary text-primary-foreground">
         <div className="container-page flex flex-col items-start justify-between gap-5 md:flex-row md:items-center">
           <div>
             <h2 className="text-3xl font-black">Planning a celebration?</h2>
