@@ -21,7 +21,7 @@ const schema = z.object({
   flavor: z.string().min(1, "Choose a flavour"),
   weight: z.string().min(1),
   budget: z.string().min(1),
-  occasion: z.string().min(1),
+  occasion: z.string().min(1, "Tell us the occasion - birthday, anniversary, or just because!"),
   customMessage: z.string().optional(),
   memoryNote: z.string().optional(),
   instructions: z.string().optional()
@@ -134,7 +134,7 @@ Please contact me.`;
       </Field>
       <Field label="Cake Category">
         <Select {...register("category")}>
-          {["Birthday Cakes", "Anniversary Cakes", "Brownies", "Cupcakes", "Bento Cakes", "Seasonal Specials"].map((item) => (
+          {["Birthday Cakes", "Anniversary Cakes", "Brownies", "Cupcakes", "Bento Cakes", "Tea Cakes"].map((item) => (
             <option key={item}>{item}</option>
           ))}
         </Select>
